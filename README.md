@@ -2,6 +2,10 @@
 
 **Photo of the box. Rules on the table.**
 
+![Angatu Guia home — search and game collection](images/angatu-home.jpg)
+
+![Angatu Guia — Catan quick guide, what is in the box](images/angatu-catan-guide.jpg)
+
 Angatu Guia is a progressive web app for customers of Angatu, a board game
 store and play space in Sorocaba, Brazil. A customer photographs a game box,
 the app identifies the title in the store's collection, and returns a visual,
